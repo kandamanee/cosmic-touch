@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@450;550;700&family=JetBrains+Mono:wght@300;450;600&family=Inter:wght@300;450;600;850&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", "Space Grotesk", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+/* ปรับลักษณะสกิลบาร์แบบเรียบเนียน (Custom Scrollbars) */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(3, 2, 12, 0.4);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(128, 222, 234, 0.25);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(128, 222, 234, 0.55);
+}
+
+/* ส่วนตัวกรองเพื่อลบการสว่างจรัสจ้าของอินพุตสำหรับ iOS */
+input[type="range"]::-webkit-slider-thumb {
+  box-shadow: 0 0 10px rgba(0, 229, 255, 0.6);
+}

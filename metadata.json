@@ -1,0 +1,6 @@
+{
+  "name": "ระบบสุริยะจักรวาล",
+  "description": "Interactive educational Solar System website with procedural 3D planet modules, interactive orbits, infographics, tabular comparison dashboards, timelines, matching games, and quizzes for students.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
